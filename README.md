@@ -1,6 +1,6 @@
 # TruePath Recorder MCP (`truepath-mcp`)
 
-An [MCP](https://modelcontextprotocol.io) server that lets your AI agent — **Claude Desktop, Claude Code, Codex, Cursor**, or any MCP client — drive [**TruePath Recorder**](https://joytruepath.com/recorder), the native macOS screen recorder: start, stop, and check recordings, list capture sources, and get the saved file path back.
+An [MCP](https://modelcontextprotocol.io) server that lets your AI agent — **Claude Desktop, Claude Code, Codex, Cursor**, or any MCP client — drive [**TruePath Recorder**](https://joytruepath.com/recorder?utm_source=github&utm_medium=referral&utm_campaign=2026-07-recorder-readme), the native macOS screen recorder: start, stop, and check recordings, list capture sources, and get the saved file path back.
 
 It's a thin, **local** bridge. **Your recordings never leave your Mac.**
 
@@ -8,7 +8,7 @@ It's a thin, **local** bridge. **Your recordings never leave your Mac.**
 
 ## Requirements
 
-- [TruePath Recorder](https://apps.apple.com/app/id6778513925) on the Mac App Store.
+- [TruePath Recorder](https://apps.apple.com/app/id6778513925?mt=12&pt=128906592&ct=2026-07-recorder-readme) on the Mac App Store.
 - In the app: **Settings → AI Agent Control → on** (off by default). That starts a local, token-protected control server this MCP talks to.
 
 ## Quick start
